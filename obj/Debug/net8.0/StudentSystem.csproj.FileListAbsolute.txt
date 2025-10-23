@@ -1,0 +1,14 @@
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\bin\Debug\net8.0\StudentSystem.exe
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\bin\Debug\net8.0\StudentSystem.deps.json
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\bin\Debug\net8.0\StudentSystem.runtimeconfig.json
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\bin\Debug\net8.0\StudentSystem.dll
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\bin\Debug\net8.0\StudentSystem.pdb
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\obj\Debug\net8.0\StudentSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\obj\Debug\net8.0\StudentSystem.AssemblyInfoInputs.cache
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\obj\Debug\net8.0\StudentSystem.AssemblyInfo.cs
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\obj\Debug\net8.0\StudentSystem.csproj.CoreCompileInputs.cache
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\obj\Debug\net8.0\StudentSystem.dll
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\obj\Debug\net8.0\refint\StudentSystem.dll
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\obj\Debug\net8.0\StudentSystem.pdb
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\obj\Debug\net8.0\StudentSystem.genruntimeconfig.cache
+C:\Users\jamesat\source\repos\swd42cMethodsStrings\StudentSystem\obj\Debug\net8.0\ref\StudentSystem.dll
